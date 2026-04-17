@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { Phone, Menu, X } from 'lucide-react'
+import Image from 'next/image'
 import settings from '@/data/settings.json'
 
 const navLinks = [
@@ -30,10 +31,8 @@ export default function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-        <a href="#" className="flex items-center gap-2">
-          <span className="font-heading text-xl font-bold text-white tracking-widest">
-            BARBER<span className="text-accent"> SHOP 11</span>
-          </span>
+        <a href="#" className="flex items-center">
+          <Image src="/logo.jpg" alt="Barber Shop 11" width={120} height={48} className="h-10 w-auto object-contain" />
         </a>
 
         <nav className="hidden md:flex items-center gap-6">

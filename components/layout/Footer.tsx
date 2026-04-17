@@ -1,4 +1,5 @@
 import { Phone, MapPin, Clock } from 'lucide-react'
+import Image from 'next/image'
 import settings from '@/data/settings.json'
 
 export default function Footer() {
@@ -7,9 +8,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <span className="font-heading text-2xl font-bold text-white tracking-widest">
-              BARBER<span className="text-accent"> SHOP 11</span>
-            </span>
+            <Image src="/logo.jpg" alt="Barber Shop 11" width={140} height={56} className="h-12 w-auto object-contain" />
             <p className="mt-3 text-text-muted text-sm">{settings.tagline}</p>
             <div className="flex items-center gap-3 mt-4">
               <a href={settings.vk} target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-accent transition-colors text-sm">ВКонтакте</a>
