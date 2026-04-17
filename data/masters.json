@@ -1,0 +1,35 @@
+[
+  {
+    "id": "victoria",
+    "name": "Виктория",
+    "role": "Барбер",
+    "photo": "/images/masters/victoria.jpg",
+    "photoFallback": "https://ui-avatars.com/api/?name=%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F&background=4A9D3E&color=fff&size=400",
+    "bio": "Работаю с мужскими стрижками любой сложности. Особенно люблю классический fade и моделирование бороды.",
+    "quote": "Спасибо Виктории за стрижку. Советую барбера",
+    "quoteAuthor": "Сергей Попов",
+    "order": 1
+  },
+  {
+    "id": "ekaterina",
+    "name": "Екатерина",
+    "role": "Барбер",
+    "photo": "/images/masters/ekaterina.jpg",
+    "photoFallback": "https://ui-avatars.com/api/?name=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0&background=4A9D3E&color=fff&size=400",
+    "bio": "Стрижки, бритьё опасной бритвой, уход за кожей лица. Внимательна к деталям.",
+    "quote": "Огромную благодарность хочу выразить мастеру Екатерине, девушка очень старательная",
+    "quoteAuthor": "Артём Трошин",
+    "order": 2
+  },
+  {
+    "id": "daria",
+    "name": "Дарья",
+    "role": "Барбер",
+    "photo": "/images/masters/daria.jpg",
+    "photoFallback": "https://ui-avatars.com/api/?name=%D0%94%D0%B0%D1%80%D1%8C%D1%8F&background=4A9D3E&color=fff&size=400",
+    "bio": "Создаю образы, которые подходят именно вам. Подберу стрижку под форму лица и стиль жизни.",
+    "quote": "Хороший сервис, современная музычка, приятный сервис, вежливая Дарья",
+    "quoteAuthor": "Andre Sergeevich",
+    "order": 3
+  }
+]

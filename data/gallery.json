@@ -1,0 +1,9 @@
+[
+  { "id": 1, "src": "/images/gallery/photo_1.jpg", "alt": "Интерьер BARBER SHOP 11", "category": "interior" },
+  { "id": 2, "src": "/images/gallery/photo_2.jpg", "alt": "Зона ожидания", "category": "interior" },
+  { "id": 3, "src": "/images/gallery/photo_3.jpg", "alt": "Мастер за работой", "category": "work" },
+  { "id": 4, "src": "/images/gallery/photo_4.jpg", "alt": "Два мастера работают одновременно", "category": "work" },
+  { "id": 5, "src": "/images/gallery/photo_5.jpg", "alt": "Станция мойки с кирпичной стеной", "category": "interior" },
+  { "id": 6, "src": "/images/gallery/photo_6.jpg", "alt": "Барберские кресла", "category": "interior" },
+  { "id": 7, "src": "/images/gallery/photo_7.jpg", "alt": "Вывеска BARBER SHOP 11", "category": "exterior" }
+]

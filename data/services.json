@@ -1,0 +1,218 @@
+[
+  {
+    "id": "haircut-machine-1",
+    "category": "haircut",
+    "name": "Стрижка под машинку (1 насадка)",
+    "duration": "30-40 мин",
+    "price": 800,
+    "icon": "Scissors",
+    "isPopular": false
+  },
+  {
+    "id": "haircut-machine-3",
+    "category": "haircut",
+    "name": "Стрижка машинкой (1-3 насадки)",
+    "duration": "40-60 мин",
+    "price": 1300,
+    "icon": "Scissors",
+    "isPopular": false
+  },
+  {
+    "id": "haircut-fade",
+    "category": "haircut",
+    "name": "Стрижка любой сложности + Fade",
+    "duration": "45-60 мин",
+    "price": 1500,
+    "icon": "Scissors",
+    "isPopular": true
+  },
+  {
+    "id": "haircut-complex",
+    "category": "haircut",
+    "name": "Стрижка любой сложности",
+    "duration": "90-120 мин",
+    "price": 2600,
+    "icon": "Scissors",
+    "isPopular": false
+  },
+  {
+    "id": "hair-tattoo",
+    "category": "haircut",
+    "name": "Hair Tattoo (выбривание полосок)",
+    "duration": "5-10 мин",
+    "price": 200,
+    "icon": "Sparkles",
+    "isPopular": false
+  },
+  {
+    "id": "haircut-kids-preschool",
+    "category": "haircut",
+    "name": "Дошкольная стрижка (3-5 лет)",
+    "duration": "45-60 мин",
+    "price": 1100,
+    "icon": "Star",
+    "isPopular": false
+  },
+  {
+    "id": "haircut-kids-teen",
+    "category": "haircut",
+    "name": "Подростковая стрижка (6-14 лет)",
+    "duration": "45-60 мин",
+    "price": 1300,
+    "icon": "Star",
+    "isPopular": false
+  },
+  {
+    "id": "beard-modeling",
+    "category": "shaving",
+    "name": "Моделирование бороды",
+    "duration": "30-60 мин",
+    "price": 1100,
+    "icon": "Zap",
+    "isPopular": false
+  },
+  {
+    "id": "shaving-head",
+    "category": "shaving",
+    "name": "Чистое бритьё головы опасной бритвой + уход",
+    "duration": "45-60 мин",
+    "price": 1300,
+    "icon": "Droplet",
+    "isPopular": false
+  },
+  {
+    "id": "shaving-wet",
+    "category": "shaving",
+    "name": "Влажное бритьё опасной бритвой + уход бороды",
+    "duration": "60 мин",
+    "price": 1400,
+    "icon": "Droplet",
+    "isPopular": false
+  },
+  {
+    "id": "combo-haircut-beard",
+    "category": "combo",
+    "name": "Стрижка + моделирование бороды",
+    "duration": "90 мин",
+    "price": 2700,
+    "icon": "Star",
+    "isPopular": true
+  },
+  {
+    "id": "combo-scrub-mask",
+    "category": "combo",
+    "name": "Скрабирование + жидкая маска для лица",
+    "duration": "30 мин",
+    "price": 1500,
+    "icon": "Heart",
+    "isPopular": false
+  },
+  {
+    "id": "combo-scrub-black",
+    "category": "combo",
+    "name": "Скрабирование + чёрная маска",
+    "duration": "30 мин",
+    "price": 1000,
+    "icon": "Heart",
+    "isPopular": false
+  },
+  {
+    "id": "face-steam",
+    "category": "face_care",
+    "name": "Распаривание + очищение кожи",
+    "duration": "20 мин",
+    "price": 500,
+    "icon": "Droplet",
+    "isPopular": false
+  },
+  {
+    "id": "face-mask-splash",
+    "category": "face_care",
+    "name": "Сплэш-маска / гель / плёнка",
+    "duration": "15 мин",
+    "price": 500,
+    "icon": "Heart",
+    "isPopular": false
+  },
+  {
+    "id": "face-eyes",
+    "category": "face_care",
+    "name": "Уход от отёков под глазами",
+    "duration": "10 мин",
+    "price": 300,
+    "icon": "Eye",
+    "isPopular": false
+  },
+  {
+    "id": "face-deep-mask",
+    "category": "face_care",
+    "name": "Маска глубокого очищения",
+    "duration": "10 мин",
+    "price": 500,
+    "icon": "Sparkles",
+    "isPopular": false
+  },
+  {
+    "id": "face-wax",
+    "category": "face_care",
+    "name": "Восковая депиляция лица",
+    "duration": "15 мин",
+    "price": 500,
+    "icon": "Zap",
+    "isPopular": false
+  },
+  {
+    "id": "color-head",
+    "category": "coloring",
+    "name": "Тонирование седины на голове",
+    "duration": "30-40 мин",
+    "price": 1300,
+    "icon": "Palette",
+    "isPopular": false
+  },
+  {
+    "id": "color-beard",
+    "category": "coloring",
+    "name": "Тонирование седины в бороде",
+    "duration": "30-40 мин",
+    "price": 1100,
+    "icon": "Palette",
+    "isPopular": false
+  },
+  {
+    "id": "removal-basic",
+    "category": "hair_removal",
+    "name": "Удаление растительности — Базовый",
+    "duration": "10 мин",
+    "price": 900,
+    "icon": "Scissors",
+    "isPopular": false
+  },
+  {
+    "id": "removal-medium",
+    "category": "hair_removal",
+    "name": "Удаление растительности — Средний",
+    "duration": "15 мин",
+    "price": 1300,
+    "icon": "Scissors",
+    "isPopular": false
+  },
+  {
+    "id": "removal-full",
+    "category": "hair_removal",
+    "name": "Удаление растительности — Полный",
+    "duration": "20 мин",
+    "price": 1700,
+    "icon": "Scissors",
+    "isPopular": false
+  },
+  {
+    "id": "styling",
+    "category": "extra",
+    "name": "Укладка волос (без стрижки)",
+    "duration": "5-10 мин",
+    "price": 500,
+    "icon": "Wind",
+    "isPopular": false
+  }
+]
